@@ -1,0 +1,80 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #fdf6e3;
+  color: #1a1a1a;
+}
+
+/* Header */
+.header {
+  background: #fff;
+  padding: 0.75rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.search-bar input {
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+/* Layout */
+.main-container {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.left-sidebar a {
+  display: block;
+  text-decoration: none;
+  padding: 0.8rem;
+  color: #555;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.left-sidebar a:hover {
+  background: #f5efe6;
+  color: #1a1a1a;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  border: none;
+  background: #f5efe6;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tabs button.active {
+  background: #1a1a1a;
+  color: white;
+}
+
+/* Results */
+.result-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.result-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
